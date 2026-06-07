@@ -1,0 +1,6 @@
+{
+  "name": "2 Minutes Junction",
+  "description": "High-conversion premium website for 2 Minutes Junction - The Maggi Cafe in Saharsa, Bihar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
